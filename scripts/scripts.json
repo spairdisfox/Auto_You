@@ -1,11 +1,572 @@
 [
   {
     "id": 1,
-    "title": "",
-    "description": "",
-    "tags": [],
-    "voiceover_script": "",
-    "visual_keywords": [],
+    "title": "Minecraft's Creeper Was a Mistake",
+    "description": "The strange accident behind Minecraft's most iconic mob. #Shorts #Gaming",
+    "tags": [
+      "minecraft",
+      "creeper",
+      "game development",
+      "shorts",
+      "gaming"
+    ],
+    "voiceover_script": "Ever wonder why Minecraft has a creature that explodes when it gets close? The Creeper came from an early model-making mistake. While building a pig, creator Markus Persson mixed up the model's dimensions, producing a tall, strange shape. Instead of throwing it away, he turned the accident into a hostile mob. Its silent approach and sudden explosion made it unforgettable. Sometimes a game legend starts with a mistake. Would you keep a design accident that good?",
+    "visual_keywords": [
+      "Minecraft creeper origin",
+      "creeper gameplay",
+      "Minecraft survival"
+    ],
+    "used": false
+  },
+  {
+    "id": 2,
+    "title": "Why Minecraft Endermen Hate Eye Contact",
+    "description": "A quick look at the eerie rule behind Endermen. #Shorts #Gaming",
+    "tags": [
+      "minecraft",
+      "enderman",
+      "game facts",
+      "shorts",
+      "gaming"
+    ],
+    "voiceover_script": "Endermen look unsettling, but their eye-contact rule makes them even stranger. In Minecraft, looking directly at an Enderman's face can make it hostile, while staring at its legs is safer. The game turns a simple action into a tense choice: do you look, or do you look away? Their teleporting movement adds to the mystery. Next time you see one, remember: don't casually lock eyes unless you're ready for a fight.",
+    "visual_keywords": [
+      "Minecraft Enderman",
+      "Enderman teleporting",
+      "Minecraft night"
+    ],
+    "used": false
+  },
+  {
+    "id": 3,
+    "title": "The Secret Behind Mario's Mustache",
+    "description": "Why an iconic game character got a mustache in the first place. #Shorts #Gaming",
+    "tags": [
+      "super mario",
+      "nintendo",
+      "gaming history",
+      "shorts",
+      "gaming"
+    ],
+    "voiceover_script": "Why does Mario have a mustache? Early game hardware made detailed faces difficult to show clearly. A mustache helped separate his nose from the rest of his face, while a hat avoided the need to animate complicated hair. His bright clothes also made him easier to recognize on a small screen. Those practical design choices became part of one of gaming's most recognizable characters. Sometimes limitations create iconic designs.",
+    "visual_keywords": [
+      "Super Mario classic",
+      "Mario pixel art",
+      "Mario gameplay"
+    ],
+    "used": false
+  },
+  {
+    "id": 4,
+    "title": "Pac-Man Was Inspired by a Pizza",
+    "description": "The famous design story behind Pac-Man's shape. #Shorts #Gaming",
+    "tags": [
+      "pacman",
+      "arcade",
+      "gaming history",
+      "shorts",
+      "gaming"
+    ],
+    "voiceover_script": "Pac-Man's creator, Toru Iwatani, wanted a game that could appeal beyond the usual space-shooter audience. The familiar story says the character's shape was inspired by a pizza with one slice missing. The result was a simple character that could be understood instantly: move through a maze, collect dots, and avoid ghosts. That clean idea helped Pac-Man become an arcade icon. What other food could inspire a game character?",
+    "visual_keywords": [
+      "Pac-Man arcade",
+      "retro maze game",
+      "Pac-Man ghosts"
+    ],
+    "used": false
+  },
+  {
+    "id": 5,
+    "title": "How Hidden Easter Eggs Became a Gaming Tradition",
+    "description": "Why developers hide surprises inside games. #Shorts #Gaming",
+    "tags": [
+      "gaming history",
+      "easter eggs",
+      "retro games",
+      "shorts",
+      "gaming"
+    ],
+    "voiceover_script": "Hidden secrets in games are often called Easter eggs. Developers use them to reward curious players with jokes, messages, secret rooms, or unexpected references. The tradition became famous through early games that included hidden credits and surprises, but there isn't one universally agreed first Easter egg. The fun part is the same today: explore places the game doesn't ask you to explore. Have you ever found a secret without looking it up?",
+    "visual_keywords": [
+      "retro video game",
+      "hidden game secret",
+      "arcade gameplay"
+    ],
+    "used": false
+  },
+  {
+    "id": 6,
+    "title": "Why Sonic Is Blue",
+    "description": "The design choice that helped Sonic stand out. #Shorts #Gaming",
+    "tags": [
+      "sonic",
+      "sega",
+      "gaming facts",
+      "shorts",
+      "gaming"
+    ],
+    "voiceover_script": "Sonic's blue color wasn't random. Sega wanted a mascot that would be instantly recognizable and fit the company's branding. Blue also matched the Sega logo, helping connect the character to the company. Add the red shoes, confident attitude, and incredible speed, and Sonic had a clear identity. A strong character design can communicate personality before the character even says a word. Were you Team Sonic or Team Mario?",
+    "visual_keywords": [
+      "Sonic the Hedgehog",
+      "Sonic running",
+      "classic Sega game"
+    ],
+    "used": false
+  },
+  {
+    "id": 7,
+    "title": "Minecraft's Nether Wasn't Always This Dangerous",
+    "description": "How the Nether grew into a full dimension. #Shorts #Gaming",
+    "tags": [
+      "minecraft",
+      "nether",
+      "game updates",
+      "shorts",
+      "gaming"
+    ],
+    "voiceover_script": "The Nether began as a dangerous alternate dimension, but updates gradually made it feel more like a complete world. New biomes, structures, mobs, and resources gave players more reasons to explore. The Nether is still risky, but it isn't just a place to gather glowstone and escape. It has its own landscapes and routes to discover. Which Nether biome do you think looks the best?",
+    "visual_keywords": [
+      "Minecraft Nether",
+      "Nether fortress",
+      "Minecraft basalt biome"
+    ],
+    "used": false
+  },
+  {
+    "id": 8,
+    "title": "Why Classic Arcade Games Never Really Ended",
+    "description": "How score chasing kept players coming back. #Shorts #Gaming",
+    "tags": [
+      "arcade",
+      "game design",
+      "gaming history",
+      "shorts",
+      "gaming"
+    ],
+    "voiceover_script": "Many classic arcade games were designed around short sessions, increasing difficulty, and score chasing. Instead of a traditional ending, the challenge often continued until the player ran out of lives or reached a score milestone. That made every attempt feel like a chance to beat your personal best. Modern games use many different structures, but the arcade idea is still alive in endless modes and score attacks. What's your favorite game to replay for a higher score?",
+    "visual_keywords": [
+      "classic arcade cabinet",
+      "retro game over screen",
+      "arcade gameplay"
+    ],
+    "used": false
+  },
+  {
+    "id": 9,
+    "title": "Why Tetris Pieces Are Called Tetrominoes",
+    "description": "The real name for those falling blocks. #Shorts #Gaming",
+    "tags": [
+      "tetris",
+      "puzzle games",
+      "gaming facts",
+      "shorts",
+      "gaming"
+    ],
+    "voiceover_script": "Those familiar Tetris shapes have a name: tetrominoes. Each piece is made from four connected squares, and the different arrangements create the puzzle's challenge. The goal looks simple, but every placement changes the space available for future pieces. That's why one careless move can cause a disaster several turns later. Tetris is a perfect example of a game that's easy to learn but difficult to master. What's your best line clear?",
+    "visual_keywords": [
+      "Tetris blocks",
+      "Tetris gameplay",
+      "retro puzzle game"
+    ],
+    "used": false
+  },
+  {
+    "id": 10,
+    "title": "The Real Inspiration Behind Zelda's Name",
+    "description": "The unusual inspiration behind a legendary game name. #Shorts #Gaming",
+    "tags": [
+      "zelda",
+      "nintendo",
+      "gaming history",
+      "shorts",
+      "gaming"
+    ],
+    "voiceover_script": "The Legend of Zelda series takes its name from Zelda Fitzgerald, the American writer and artist. Series creator Shigeru Miyamoto liked the sound of the name and thought it was memorable. The fantasy world, however, was inspired by Miyamoto's childhood experiences exploring fields, forests, and caves. That sense of discovery became central to the series. A real-world name and childhood curiosity helped shape a legendary adventure.",
+    "visual_keywords": [
+      "Legend of Zelda",
+      "Hyrule landscape",
+      "Zelda gameplay"
+    ],
+    "used": false
+  },
+  {
+    "id": 11,
+    "title": "Why GTA Uses a Wanted Level",
+    "description": "How a simple system makes every chase more intense. #Shorts #Gaming",
+    "tags": [
+      "gta",
+      "game design",
+      "open world",
+      "shorts",
+      "gaming"
+    ],
+    "voiceover_script": "Why do GTA police chases get more intense as your wanted level rises? The wanted system communicates danger without needing a long explanation. More stars mean a stronger response and a bigger challenge for the player. It turns a simple decision into a dramatic chase: escape, hide, or keep causing trouble. It's a clear example of game design using a visual meter to make consequences easy to understand. What's the highest wanted level you've survived?",
+    "visual_keywords": [
+      "GTA wanted stars",
+      "GTA police chase",
+      "open world driving"
+    ],
+    "used": false
+  },
+  {
+    "id": 12,
+    "title": "The Creepiest Thing About Subnautica",
+    "description": "Why the ocean feels scary even when nothing attacks you. #Shorts #Gaming",
+    "tags": [
+      "subnautica",
+      "horror games",
+      "game design",
+      "shorts",
+      "gaming"
+    ],
+    "voiceover_script": "Subnautica can be terrifying even before a monster appears. The ocean is dark, visibility is limited, and the sound design makes distant movement feel important. You often can't tell what's below you, which lets your imagination fill in the gaps. The game uses the fear of the unknown as much as it uses actual threats. Sometimes the scariest thing in a game is what you can't see. Would you explore the deepest area alone?",
+    "visual_keywords": [
+      "Subnautica deep ocean",
+      "underwater leviathan",
+      "Subnautica exploration"
+    ],
+    "used": false
+  },
+  {
+    "id": 13,
+    "title": "Roblox Isn't Just One Game",
+    "description": "The platform fact that changes how you see Roblox. #Shorts #Gaming",
+    "tags": [
+      "roblox",
+      "gaming facts",
+      "user generated games",
+      "shorts",
+      "gaming"
+    ],
+    "voiceover_script": "Roblox isn't one single game. It's a platform where creators build and publish their own interactive experiences using Roblox Studio. That means one session might be an obstacle course, the next a role-playing world, and the next a racing game. The variety comes from the community making experiences for other players. So when someone says they play Roblox, the next question is: which experience? What's your current favorite?",
+    "visual_keywords": [
+      "Roblox experiences",
+      "Roblox obby",
+      "Roblox simulator"
+    ],
+    "used": false
+  },
+  {
+    "id": 14,
+    "title": "Why Fortnite's Map Keeps Changing",
+    "description": "How a changing island keeps a battle royale fresh. #Shorts #Gaming",
+    "tags": [
+      "fortnite",
+      "game design",
+      "battle royale",
+      "shorts",
+      "gaming"
+    ],
+    "voiceover_script": "Fortnite's map changes through seasons and live events, giving players new places to explore and new stories to follow. A changing map also gives returning players a reason to check what's different. Instead of keeping the world exactly the same, the game treats its island as a stage that can evolve. What's one Fortnite location you wish would return?",
+    "visual_keywords": [
+      "Fortnite island",
+      "Fortnite live event",
+      "Fortnite gameplay"
+    ],
+    "used": false
+  },
+  {
+    "id": 15,
+    "title": "Why Minecraft's Music Feels So Nostalgic",
+    "description": "Why a quiet soundtrack can make a world feel huge. #Shorts #Gaming",
+    "tags": [
+      "minecraft",
+      "music",
+      "game design",
+      "shorts",
+      "gaming"
+    ],
+    "voiceover_script": "Minecraft's music often stays gentle and spacious, even when the world around you is huge. The quiet melodies leave room for footsteps, weather, and the sounds of the environment. That contrast can make ordinary moments feel memorable: building a small house, watching the sunset, or walking across a mountain. Music doesn't always need to be loud to create emotion. Which Minecraft track takes you straight back to your first world?",
+    "visual_keywords": [
+      "Minecraft peaceful landscape",
+      "Minecraft sunset",
+      "Minecraft music gameplay"
+    ],
+    "used": false
+  },
+  {
+    "id": 16,
+    "title": "Why Dark Souls Bonfires Feel Like Relief",
+    "description": "A game mechanic that turns a tiny flame into a landmark. #Shorts #Gaming",
+    "tags": [
+      "dark souls",
+      "game design",
+      "soulslike",
+      "shorts",
+      "gaming"
+    ],
+    "voiceover_script": "In Dark Souls, a bonfire is more than a checkpoint. It gives players a moment to rest, recover, and prepare before heading back into danger. Because the world can be punishing, finding a bonfire feels like a real achievement. Its warm light stands out against the dark environments, making it a symbol of safety. What's the most relieving bonfire you've ever discovered?",
+    "visual_keywords": [
+      "Dark Souls bonfire",
+      "Dark Souls rest",
+      "Dark Souls environment"
+    ],
+    "used": false
+  },
+  {
+    "id": 17,
+    "title": "The Portal Gun Is a Puzzle Genius",
+    "description": "How one simple tool creates mind-bending challenges. #Shorts #Gaming",
+    "tags": [
+      "portal",
+      "puzzle games",
+      "game mechanics",
+      "shorts",
+      "gaming"
+    ],
+    "voiceover_script": "Portal takes a simple idea and turns it into a whole puzzle language: create two linked portals and use them to move through space. Players learn to think about momentum, angles, and timing rather than just walking to the exit. Each new test builds on what you already know. That's why the portal gun feels so powerful without needing dozens of buttons. Which test chamber made you stop and think?",
+    "visual_keywords": [
+      "Portal gun",
+      "Portal test chamber",
+      "Portal gameplay"
+    ],
+    "used": false
+  },
+  {
+    "id": 18,
+    "title": "Among Us Wasn't Always a Huge Hit",
+    "description": "The small indie game that found a massive audience later. #Shorts #Gaming",
+    "tags": [
+      "among us",
+      "indie games",
+      "gaming history",
+      "shorts",
+      "gaming"
+    ],
+    "voiceover_script": "Among Us first launched in 2018, but it became a huge mainstream hit in 2020. Online creators and streamers helped bring attention to its simple mix of teamwork, deception, and social deduction. The game shows how a small idea can find a massive audience when people enjoy playing and watching it together. Have you ever correctly guessed the impostor before the meeting?",
+    "visual_keywords": [
+      "Among Us crewmates",
+      "Among Us spaceship",
+      "Among Us gameplay"
+    ],
+    "used": false
+  },
+  {
+    "id": 19,
+    "title": "Why Animal Crossing Uses Real Time",
+    "description": "How a game makes tomorrow feel like tomorrow. #Shorts #Gaming",
+    "tags": [
+      "animal crossing",
+      "simulation",
+      "game design",
+      "shorts",
+      "gaming"
+    ],
+    "voiceover_script": "Animal Crossing uses your real-world clock, so the in-game time changes along with your day. Shops open and close, seasons shift, and events happen on particular dates. That design makes the village feel like a place that continues to exist between play sessions. It also gives players a reason to return at different times. Do you prefer playing in the morning or at night?",
+    "visual_keywords": [
+      "Animal Crossing village",
+      "Animal Crossing seasons",
+      "Animal Crossing gameplay"
+    ],
+    "used": false
+  },
+  {
+    "id": 20,
+    "title": "The Sound That Warns You in Minecraft",
+    "description": "Listen closely: some game sounds are clues. #Shorts #Gaming",
+    "tags": [
+      "minecraft",
+      "sound design",
+      "gaming tips",
+      "shorts",
+      "gaming"
+    ],
+    "voiceover_script": "Minecraft uses sound to help players understand the world. Footsteps, creature noises, cave ambience, and block sounds can all give clues about what's nearby. Some sounds are simply atmosphere, while others can signal danger or an important event. Learning to listen can make exploration feel different. Try turning up the game audio and paying attention next time you enter a cave. What Minecraft sound creeps you out most?",
+    "visual_keywords": [
+      "Minecraft cave",
+      "Minecraft sculk sensor",
+      "Minecraft ambience"
+    ],
+    "used": false
+  },
+  {
+    "id": 21,
+    "title": "Why Racing Games Use a Ghost Car",
+    "description": "The clever rival that helps you beat your own best time. #Shorts #Gaming",
+    "tags": [
+      "racing games",
+      "game mechanics",
+      "gaming facts",
+      "shorts",
+      "gaming"
+    ],
+    "voiceover_script": "A ghost car in a racing game is often a recording of a previous run. It lets you race against your own best time without needing another player online. You can see where you gained time, where you braked too early, and where a better line might help. It's a simple tool that turns practice into a direct competition with yourself. Do you chase perfect laps or just race for fun?",
+    "visual_keywords": [
+      "racing game ghost car",
+      "time trial racing",
+      "racing gameplay"
+    ],
+    "used": false
+  },
+  {
+    "id": 22,
+    "title": "Why First-Person Horror Feels So Scary",
+    "description": "Why seeing through the character's eyes can feel scarier. #Shorts #Gaming",
+    "tags": [
+      "horror games",
+      "game design",
+      "first person",
+      "shorts",
+      "gaming"
+    ],
+    "voiceover_script": "First-person horror games put the camera where the character's eyes would be. That can make spaces feel more personal because you experience the hallway, darkness, and sudden surprises from close up. The limited view can also make it harder to understand what's around you. Developers use this perspective to build tension and make players feel present in the scene. Which first-person horror game scared you the most?",
+    "visual_keywords": [
+      "first person horror",
+      "dark game corridor",
+      "horror gameplay"
+    ],
+    "used": false
+  },
+  {
+    "id": 23,
+    "title": "Why Skyrim Players Still Find New Things",
+    "description": "How exploration and player choice keep a world alive. #Shorts #Gaming",
+    "tags": [
+      "skyrim",
+      "open world",
+      "gaming facts",
+      "shorts",
+      "gaming"
+    ],
+    "voiceover_script": "Skyrim encourages players to wander away from the main quest. You might set out to visit one town and end up finding a cave, a side quest, or a strange character on the road. That freedom creates stories that feel personal because different players discover different things. The world rewards curiosity, even when you're not following the main objective. What's the weirdest thing you've stumbled across in Skyrim?",
+    "visual_keywords": [
+      "Skyrim mountain",
+      "Skyrim dragon",
+      "Skyrim exploration"
+    ],
+    "used": false
+  },
+  {
+    "id": 24,
+    "title": "The Tiny Detail That Makes Mario Feel Responsive",
+    "description": "Why good controls can matter more than graphics. #Shorts #Gaming",
+    "tags": [
+      "super mario",
+      "game design",
+      "platformers",
+      "shorts",
+      "gaming"
+    ],
+    "voiceover_script": "Good platform controls make a character feel responsive. When you press jump, the game needs to respond in a way that feels predictable and fair. Small details like acceleration, air control, and jump timing can make movement satisfying. That's one reason simple-looking platform games can take enormous effort to polish. Great controls are something you feel more than notice. Which platformer has the best movement?",
+    "visual_keywords": [
+      "Super Mario jumping",
+      "Mario platform gameplay",
+      "classic platformer"
+    ],
+    "used": false
+  },
+  {
+    "id": 25,
+    "title": "Why Minecraft Villagers Have Their Own Sounds",
+    "description": "The simple audio design that makes villages feel alive. #Shorts #Gaming",
+    "tags": [
+      "minecraft",
+      "villagers",
+      "sound design",
+      "shorts",
+      "gaming"
+    ],
+    "voiceover_script": "Minecraft villagers have recognizable sounds and routines that help make villages feel populated. Their short vocalizations aren't full spoken language, but they give villagers personality and make interactions easy to recognize. Add their jobs, workstations, and daily schedules, and a village starts to feel like a small community. Which villager trade do you always look for?",
+    "visual_keywords": [
+      "Minecraft village",
+      "Minecraft villagers trading",
+      "Minecraft workstation"
+    ],
+    "used": false
+  },
+  {
+    "id": 26,
+    "title": "How Speedrunners Break Games Without Hacking",
+    "description": "The clever tricks behind out-of-the-box speedruns. #Shorts #Gaming",
+    "tags": [
+      "speedrunning",
+      "gaming facts",
+      "game mechanics",
+      "shorts",
+      "gaming"
+    ],
+    "voiceover_script": "Speedrunners try to finish games as quickly as possible, often discovering clever techniques that ordinary players never notice. Some use intended mechanics in unusual ways; others use glitches that are allowed under a category's rules. It isn't automatically hacking. Speedrunning is about practice, precise timing, and understanding how a game behaves. Have you ever tried speedrunning a game you know well?",
+    "visual_keywords": [
+      "speedrun gameplay",
+      "platform game glitch",
+      "speedrunner timer"
+    ],
+    "used": false
+  },
+  {
+    "id": 27,
+    "title": "Why Boss Music Makes a Fight Feel Bigger",
+    "description": "How sound tells your brain the stakes just changed. #Shorts #Gaming",
+    "tags": [
+      "game music",
+      "boss fights",
+      "game design",
+      "shorts",
+      "gaming"
+    ],
+    "voiceover_script": "Boss music changes how a fight feels. A new musical theme tells you that this moment matters, even before you understand the boss's moves. Strong rhythms can make attacks feel heavier, while quieter sections can build suspense. Music is part of the challenge because it shapes your emotions while you play. Which boss theme instantly gives you chills?",
+    "visual_keywords": [
+      "video game boss battle",
+      "boss arena",
+      "gaming soundtrack"
+    ],
+    "used": false
+  },
+  {
+    "id": 28,
+    "title": "The Mystery of the Backrooms in Games",
+    "description": "How an internet horror idea became a game setting. #Shorts #Gaming",
+    "tags": [
+      "backrooms",
+      "indie horror",
+      "internet culture",
+      "shorts",
+      "gaming"
+    ],
+    "voiceover_script": "The Backrooms began as an internet horror concept about endless, empty spaces that feel familiar but wrong. Its yellow rooms and buzzing lights inspired creators to make games that focus on isolation, exploration, and the fear of being lost. The idea spread because it turns an ordinary-looking place into something unsettling. Would you explore an endless hallway if you knew you might not find the exit?",
+    "visual_keywords": [
+      "Backrooms yellow hallway",
+      "liminal space horror",
+      "Backrooms game"
+    ],
+    "used": false
+  },
+  {
+    "id": 29,
+    "title": "Why Game Worlds Use Invisible Walls",
+    "description": "The hidden design trick that keeps players in bounds. #Shorts #Gaming",
+    "tags": [
+      "game design",
+      "open world",
+      "gaming facts",
+      "shorts",
+      "gaming"
+    ],
+    "voiceover_script": "Invisible walls are boundaries that stop players from leaving the intended play area. Developers use them when a cliff, ocean, or distant mountain isn't meant to be explored. A good game tries to hide these limits with natural barriers, scenery, or level design. Next time you reach the edge of a map, look closely: the world may be guiding you without saying a word.",
+    "visual_keywords": [
+      "video game map boundary",
+      "open world landscape",
+      "game environment"
+    ],
+    "used": false
+  },
+  {
+    "id": 30,
+    "title": "What Makes a Game Feel Replayable?",
+    "description": "Three design ideas that make players come back. #Shorts #Gaming",
+    "tags": [
+      "game design",
+      "gaming facts",
+      "video games",
+      "shorts",
+      "gaming"
+    ],
+    "voiceover_script": "Why do some games keep you playing for hundreds of hours? Often it's a mix of clear goals, meaningful progress, interesting choices, and surprises. A game might reward skill, invite exploration, or let you create something personal. Replayability doesn't always come from having the biggest map; it comes from giving players reasons to return. What's the one game you never seem to get bored of?",
+    "visual_keywords": [
+      "video game genres montage",
+      "open world gameplay",
+      "platformer gameplay"
+    ],
     "used": false
   }
 ]
