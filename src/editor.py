@@ -1,3 +1,4 @@
+
 import re
 import os
 import tempfile
@@ -7,6 +8,7 @@ from moviepy.editor import (
     concatenate_audioclips, ColorClip,
 )
 import PIL.Image
+
 if not hasattr(PIL.Image, "ANTIALIAS"):
     PIL.Image.ANTIALIAS = PIL.Image.LANCZOS
 
@@ -18,84 +20,127 @@ CAPTION_Y = TARGET_H - 600
 
 def _split_phrases(text: str) -> list[str]:
     text = text.strip()
-    sentences = re.split(r"(?<=[.!?])\s+", text)
+    sentences = re.split(r"(?&lt;=[.!?])\s+", text)
     phrases = []
+
     for s in sentences:
         s = s.strip()
         if not s:
             continue
+
         if len(s.split()) > 6:
-            parts = re.split(r"(?<=[,;:])\s+", s)
+            parts = re.split(r"(?&lt;=[,;:])\s+", s)
             phrases.extend(p.strip() for p in parts if p.strip())
         else:
             phrases.append(s)
+
     return phrases
 
 
-def _estimate_timings(phrases: list[str], total_duration: float) -> list[tuple[str, float]]:
+def _estimate_timings(
+    phrases: list[str], total_duration: float
+) -> list[tuple[str, float]]:
     if not phrases:
         return []
+
     word_counts = [len(p.split()) for p in phrases]
     total_words = sum(word_counts)
+
     if total_words == 0:
         return [(phrases[0], total_duration)]
-    return [(p, (wc / total_words) * total_duration) for p, wc in zip(phrases, word_counts)]
+
+    return [
+        (p, (wc / total_words) * total_duration)
+        for p, wc in zip(phrases, word_counts)
+    ]
 
 
 def _crop_to_portrait(clip):
     w, h = clip.size
     target_ratio = TARGET_W / TARGET_H
     current_ratio = w / h
+
     if current_ratio > target_ratio:
         new_w = int(h * target_ratio)
         x_center = w // 2
-        clip = clip.crop(x1=x_center - new_w // 2, x2=x_center + new_w // 2)
+        clip = clip.crop(
+            x1=x_center - new_w // 2,
+            x2=x_center + new_w // 2
+        )
+
     elif current_ratio < target_ratio:
         new_h = int(w / target_ratio)
         y_center = h // 2
-        clip = clip.crop(y1=y_center - new_h // 2, y2=y_center + new_h // 2)
+        clip = clip.crop(
+            y1=y_center - new_h // 2,
+            y2=y_center + new_h // 2
+        )
+
     return clip.resize((TARGET_W, TARGET_H))
-
-
-
 
 
 def _interleave(video_clips: list, image_clips: list) -> list:
     if not image_clips:
         return list(video_clips)
+
+    if not video_clips:
+        return list(image_clips)
+
     result = []
     gap = max(1, len(video_clips) // len(image_clips))
     img_idx = 0
+
     for i, v in enumerate(video_clips):
         if img_idx < len(image_clips) and i > 0 and i % gap == 0:
             result.append(image_clips[img_idx])
             img_idx += 1
+
         result.append(v)
+
     while img_idx < len(image_clips):
         result.append(image_clips[img_idx])
         img_idx += 1
+
     return result
 
 
 def _make_caption(text: str, start: float, dur: float):
     txt = TextClip(
-        text, fontsize=60, color="white", font=FONT,
-        size=(TARGET_W - 200, None), method="caption", align="center",
-        stroke_color="black", stroke_width=2,
+        text,
+        fontsize=60,
+        color="white",
+        font=FONT,
+        size=(TARGET_W - 200, None),
+        method="caption",
+        align="center",
+        stroke_color="black",
+        stroke_width=2,
     )
+
     txt_w, txt_h = txt.size
-    bg_box = ColorClip(size=(txt_w + 40, txt_h + 20), color=(0, 0, 0))
+
+    bg_box = ColorClip(
+        size=(txt_w + 40, txt_h + 20),
+        color=(0, 0, 0)
+    )
+
     bg_box = bg_box.set_opacity(0.7)
     bg_box = bg_box.set_position(("center", CAPTION_Y - 10))
     txt = txt.set_position(("center", CAPTION_Y))
-    caption = CompositeVideoClip([bg_box, txt], size=(TARGET_W, TARGET_H))
-    caption = caption.set_start(start).set_duration(dur)
-    return caption
+
+    caption = CompositeVideoClip(
+        [bg_box, txt],
+        size=(TARGET_W, TARGET_H)
+    )
+
+    return caption.set_start(start).set_duration(dur)
 
 
 class VideoEditor:
     def __init__(self, workdir: str | None = None):
-        self.workdir = workdir or tempfile.mkdtemp(prefix="shorts_edit_")
+        self.workdir = workdir or tempfile.mkdtemp(
+            prefix="shorts_edit_"
+        )
 
     def compose(
         self,
@@ -108,10 +153,12 @@ class VideoEditor:
         music_path: str | None = None,
         sfx_tracks: list[tuple[str, float]] | None = None,
     ) -> str:
+
         image_paths = image_paths or []
 
         print("Loading video clips...")
         video_clips = []
+
         for path in video_paths:
             try:
                 clip = VideoFileClip(path)
@@ -120,11 +167,10 @@ class VideoEditor:
                 video_clips.append(clip)
             except Exception as e:
                 print(f"  Failed to load {path}: {e}")
-        if not video_clips:
-            raise RuntimeError("No usable video clips to compose")
 
         print("Loading images...")
         image_clips = []
+
         for path in image_paths:
             try:
                 clip = ImageClip(path)
@@ -134,21 +180,32 @@ class VideoEditor:
             except Exception as e:
                 print(f"  Failed to load image {path}: {e}")
 
+        if not video_clips and not image_clips:
+            raise RuntimeError(
+                "No usable video clips or images to compose"
+            )
+
         print("Interleaving clips...")
         segments = _interleave(video_clips, image_clips)
 
         total_raw = sum(c.duration for c in segments)
+
+        if total_raw <= 0:
+            raise RuntimeError("Media duration is zero")
+
         if total_raw < audio_duration:
             factor = int(audio_duration / total_raw) + 1
             segments = segments * factor
 
         trimmed = []
         accumulated = 0.0
+
         for c in segments:
             needed = audio_duration - accumulated
+
             if needed <= 0:
-                c.close()
                 break
+
             if c.duration > needed:
                 trimmed.append(c.subclip(0, needed))
                 accumulated += needed
@@ -156,10 +213,16 @@ class VideoEditor:
                 trimmed.append(c)
                 accumulated += c.duration
 
-        print(f"  {len(trimmed)} segments ({accumulated:.1f}s total)")
+        print(
+            f"  {len(trimmed)} segments "
+            f"({accumulated:.1f}s total)"
+        )
 
         print("Concatenating video...")
-        final_video = concatenate_videoclips(trimmed, method="chain")
+        final_video = concatenate_videoclips(
+            trimmed,
+            method="chain"
+        )
 
         print("Mixing audio...")
         voiceover = AudioFileClip(audio_path)
@@ -168,45 +231,73 @@ class VideoEditor:
         if music_path and os.path.isfile(music_path):
             try:
                 bg_music = AudioFileClip(music_path)
+
                 if bg_music.duration < audio_duration:
-                    n = int(audio_duration / bg_music.duration) + 1
-                    bg_music = concatenate_audioclips([bg_music] * n)
-                    bg_music = bg_music.subclip(0, audio_duration)
+                    n = int(
+                        audio_duration / bg_music.duration
+                    ) + 1
+
+                    bg_music = concatenate_audioclips(
+                        [bg_music] * n
+                    )
+
+                    bg_music = bg_music.subclip(
+                        0, audio_duration
+                    )
+
                 bg_music = bg_music.set_duration(audio_duration)
-                bg_music = bg_music.volumex(0.08)  # Duck BGM slightly lower for clear narrator voiceover
+                bg_music = bg_music.volumex(0.08)
                 audio_tracks.append(bg_music)
+
             except Exception as e:
                 print(f"  Failed to load background music: {e}")
 
-        # Mix sound effects at specified timestamps
         sfx_tracks = sfx_tracks or []
+
         for sfx_path, timestamp in sfx_tracks:
             try:
                 if os.path.isfile(sfx_path):
                     sfx_clip = AudioFileClip(sfx_path)
-                    sfx_clip = sfx_clip.set_duration(min(sfx_clip.duration, 5.0))
-                    sfx_clip = sfx_clip.volumex(0.8).set_start(timestamp)
+                    sfx_clip = sfx_clip.set_duration(
+                        min(sfx_clip.duration, 5.0)
+                    )
+                    sfx_clip = sfx_clip.volumex(0.8)
+                    sfx_clip = sfx_clip.set_start(timestamp)
+
                     audio_tracks.append(sfx_clip)
-                    print(f"  Mixed sound effect '{os.path.basename(sfx_path)}' at {timestamp:.2f}s")
+
+                    print(
+                        f"  Mixed sound effect "
+                        f"'{os.path.basename(sfx_path)}' "
+                        f"at {timestamp:.2f}s"
+                    )
+
             except Exception as e:
-                print(f"  Failed to mix sound effect {sfx_path}: {e}")
+                print(f"  Failed to mix sound effect: {e}")
 
         final_audio = CompositeAudioClip(audio_tracks)
         final_video = final_video.set_audio(final_audio)
 
         print("Generating captions...")
         phrases = _split_phrases(script)
-        timings = _estimate_timings(phrases, audio_duration)
+        timings = _estimate_timings(
+            phrases,
+            audio_duration
+        )
 
         subtitle_clips = []
         current_time = 0.0
+
         for text, dur in timings:
             sub = _make_caption(text, current_time, dur)
             subtitle_clips.append(sub)
             current_time += dur
 
         print("Compositing final video...")
-        final = CompositeVideoClip([final_video, *subtitle_clips], size=(TARGET_W, TARGET_H))
+        final = CompositeVideoClip(
+            [final_video, *subtitle_clips],
+            size=(TARGET_W, TARGET_H)
+        )
 
         print("Rendering...")
         final.write_videofile(
@@ -221,14 +312,23 @@ class VideoEditor:
         )
 
         for c in trimmed:
-            c.close()
+            try:
+                c.close()
+            except Exception:
+                pass
+
         for t in subtitle_clips:
-            t.close()
+            try:
+                t.close()
+            except Exception:
+                pass
+
         for track in audio_tracks:
             try:
                 track.close()
             except Exception:
                 pass
+
         final_video.close()
         final.close()
 
